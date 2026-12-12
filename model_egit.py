@@ -6,7 +6,7 @@ from sklearn.ensemble import RandomForestClassifier
 from sklearn.metrics import accuracy_score, precision_score, recall_score, f1_score
 
 # 1. PostgreSQL Bağlantısı
-DB_URL = "postgresql+psycopg2://postgres:SIFRENIZI_YAZIN@localhost:5432/anomali_db"
+DB_URL = "postgresql://postgres:1234@db:5432/anomali_db"
 engine = create_engine(DB_URL)
 
 # 2. Verinin SQL JOIN Sorgusu ile Veritabanından Çekilmesi

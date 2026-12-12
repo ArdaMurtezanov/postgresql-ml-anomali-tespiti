@@ -2,7 +2,7 @@ import pandas as pd
 import numpy as np
 from sqlalchemy import create_engine
 
-DB_URL = "postgresql+psycopg2://postgres:SIFRENIZI_YAZIN@localhost:5432/anomali_db"
+DB_URL = "postgresql://postgres:1234@db:5432/anomali_db"
 engine = create_engine(DB_URL)
 
 hesaplar_df = pd.DataFrame({
